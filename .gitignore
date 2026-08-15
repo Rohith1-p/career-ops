@@ -36,3 +36,17 @@ node_modules/
 .claude/memory/
 career-dashboard
 package-lock.json
+
+# Personal resume data (this repo is PUBLIC — never commit)
+cv.md
+Rohith Perumandla.md
+dashboard.html
+data.json
+data/job-leads-*.md
+data/reports/
+batch/tracker-additions/merged/
+_batch-pdf.mjs
+scripts/__pycache__/
+# Scripts with hardcoded personal contact info
+scripts/regenerate-all-pdfs.py
+scripts/daily-pdfs-2026-06-13.py
